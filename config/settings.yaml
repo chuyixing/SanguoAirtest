@@ -1,0 +1,155 @@
+device:
+  platform: windows
+  android_serial: ''
+  window_title: ''
+global:
+  click_interval: 2
+  screenshot_dir: ./images
+  log_dir: ./logs
+  log_level: INFO
+hotkeys:
+  start_pause: F1
+  stop: F2
+  help: F3
+bandit_camp:
+  enabled: true
+  interval: 150
+  rounds: 10
+  click_interval: 2
+  search_pos:
+  - 1879
+  - 608
+  swipe_start_pos:
+  - 1888
+  - 895
+  swipe_end_pos:
+  - 1932
+  - 895
+  type_confirm_pos:
+  - 1979
+  - 897
+  search_confirm_pos:
+  - 2070
+  - 789
+  attack_pos:
+  - 2073
+  - 469
+  team_confirm_pos:
+  - 1954
+  - 845
+  dispatch_pos:
+  - 2080
+  - 953
+  positions: []
+  search_delay: 1000
+  swipe_delay: 1000
+  type_confirm_delay: 1000
+  search_confirm_delay: 1000
+  attack_delay: 1000
+  rally_delay: 1000
+  team_confirm_delay: 1000
+  rally_pos:
+  - 2067
+  - 708
+sanguo_bandit:
+  enabled: true
+  interval: 52
+  rounds: 10
+  click_interval: 2
+  search_pos:
+  - 1445
+  - 680
+  swipe_start_pos: []
+  swipe_end_pos: []
+  type_confirm_pos: []
+  search_confirm_pos:
+  - 1642
+  - 859
+  attack_pos:
+  - 1651
+  - 534
+  team_confirm_pos:
+  - 1517
+  - 912
+  dispatch_pos:
+  - 1652
+  - 1020
+  positions: []
+  search_delay: 1000
+  swipe_delay: 1000
+  type_confirm_delay: 1000
+  search_confirm_delay: 1000
+  attack_delay: 1000
+  team_confirm_delay: 1000
+heroes:
+  enabled: true
+  interval: 60
+  rounds: 5
+  click_interval: 2
+  battle_wait: 40
+  confirm_pos: '[1080, 570]'
+  positions: []
+train_soldiers:
+  enabled: true
+  interval: 32400
+  rounds: 10
+  click_interval: 2
+  return_pos:
+  - 1230
+  - 790
+  positions: []
+huatuo:
+  enabled: true
+  interval: 52
+  rounds: 10
+  click_interval: 2
+  positions: []
+hero_challenge:
+  enabled: true
+  interval: 30
+  rounds: 30
+  click_interval: 1
+  popup_extra_wait: 1
+  positions: []
+garrison:
+  enabled: true
+  first_launch: ''
+  interval: 240
+  delay: 1.0
+  troop_count: 2
+  positions: []
+  rounds: 10
+resource_collection:
+  enabled: true
+  click_interval: 2
+  meat:
+    positions: []
+  wood:
+    positions: []
+  coal:
+    positions: []
+  iron:
+    positions: []
+  interval: 60
+  rounds: 10
+treasure:
+  enabled: true
+  interval: 2
+  rounds: 50
+  threshold: 0.7
+  treasure_icon: ./images/treasure_icon.png
+  treasure_button: ./images/treasure_button.png
+  wait_for_dialog: 0.8
+  wait_after_grab: 1.0
+custom:
+  enabled: true
+  interval: 60
+  rounds: 1
+  steps:
+  - type: click
+    name: 点击
+    delay_ms: 1000
+    pos:
+    - 0
+    - 0
+  profiles: {}
